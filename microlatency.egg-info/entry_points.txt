@@ -1,0 +1,2 @@
+[console_scripts]
+microlatency = microlatency.cli:main
